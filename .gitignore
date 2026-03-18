@@ -1,1 +1,5 @@
 .venv
+fim-tool/logs/activity.log
+fim-tool/__pycache__/config.cpython-313.pyc
+fim-tool/target_folder/test_file.txt
+fim-tool/__pycache__/hash_utils.cpython-313.pyc
